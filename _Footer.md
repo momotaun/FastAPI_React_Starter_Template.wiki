@@ -12,4 +12,4 @@ Crafted for modern, scalable, and maintainable full-stack development.
 - 📚 Documentation and support: See the [Wiki](../../wiki) or open an [Issue](../../issues)
 - 💡 Contributions welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting PRs.
 
-**© 2025 Your Name or Organization. Licensed under the
+**© 2025 Moeketsi Motaung. Licensed under the
